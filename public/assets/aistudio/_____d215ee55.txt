@@ -1,0 +1,15 @@
+pip install pandas matplotlib #ライブラリの準備
+
+[プログラムの初めに]
+import matplotlib.pyplot as plt
+import matplotlib as mpl
+
+[フォント名を確認]
+import matplotlib.font_manager as fm
+
+for font in fm.findSystemFonts(fontpaths=None, fontext='ttf'):
+    if 'YuGothic' in font or 'Meiryo' in font:
+        print(font)
+
+# macOSの日本語フォントを指定（上記で出力された名前）
+mpl.rcParams['font.family'] = 'Arial Unicode MS'
